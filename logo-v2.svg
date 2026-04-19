@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 72" role="img" aria-label="PGPS — ProGrowth People Solutions">
+  <title>PGPS — ProGrowth People Solutions</title>
+  <defs>
+    <style><![CDATA[
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,800&family=Inter:opsz,wght@14..32,300&display=swap');
+      .v2-wordmark { font-family:'Playfair Display',Georgia,'Times New Roman',serif; font-size:42px; font-weight:800; font-style:italic; }
+      .v2-sub      { font-family:'Inter',system-ui,-apple-system,sans-serif; font-size:9px; font-weight:300; }
+      .v2-growth   { fill:#EDEAD4; }
+      .v2-sub      { fill:#8A8694; }
+      @media (prefers-color-scheme:light) {
+        .v2-growth { fill:#0D0D12; }
+        .v2-sub    { fill:#6B6876; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Line 1: "Pro" in gold + "Growth" in primary text — a single italic display line -->
+  <text text-anchor="middle" x="140" y="46" class="v2-wordmark">
+    <tspan fill="#C9A355">Pro</tspan><tspan class="v2-growth">Growth</tspan>
+  </text>
+
+  <!-- Ruled separator — visually matches text width -->
+  <line x1="32" y1="53" x2="248" y2="53"
+        stroke="#C9A355" stroke-width="0.85" opacity="0.45"/>
+
+  <!-- Full name — stretched to match rule width -->
+  <text x="140" y="66"
+        text-anchor="middle"
+        textLength="216"
+        lengthAdjust="spacing"
+        class="v2-sub">PEOPLE  SOLUTIONS</text>
+</svg>

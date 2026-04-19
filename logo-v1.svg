@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" role="img" aria-label="PGPS — ProGrowth People Solutions">
+  <title>PGPS — ProGrowth People Solutions</title>
+  <defs>
+    <style><![CDATA[
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&family=Inter:opsz,wght@14..32,300&display=swap');
+      .v1-pgps { font-family:'Playfair Display',Georgia,'Times New Roman',serif; font-size:28px; font-weight:800; letter-spacing:5px; }
+      .v1-full { font-family:'Inter',system-ui,-apple-system,sans-serif; font-size:8.5px; font-weight:300; letter-spacing:2.6px; }
+      .v1-pgps { fill:#EDEAD4; }
+      .v1-full  { fill:#8A8694; }
+      @media (prefers-color-scheme:light) {
+        .v1-pgps { fill:#0D0D12; }
+        .v1-full  { fill:#6B6876; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Mark: three ascending nodes — growth trajectory + people -->
+  <!-- Faint connecting line, perfectly collinear with the three circle centres -->
+  <line x1="14" y1="52" x2="52" y2="12"
+        stroke="#C9A355" stroke-width="0.9" stroke-linecap="round" opacity="0.24"/>
+  <!-- Bottom node — smallest, most muted -->
+  <circle cx="14" cy="52" r="5"   fill="#C9A355" opacity="0.46"/>
+  <!-- Mid node -->
+  <circle cx="33" cy="32" r="7"   fill="#C9A355" opacity="0.72"/>
+  <!-- Top node — largest, full brightness -->
+  <circle cx="52" cy="12" r="9"   fill="#C9A355"/>
+
+  <!-- Thin vertical separator -->
+  <line x1="70" y1="14" x2="70" y2="52"
+        stroke="#C9A355" stroke-width="0.7" opacity="0.22"/>
+
+  <!-- Wordmark -->
+  <text x="82" y="37" class="v1-pgps">PGPS</text>
+
+  <!-- Full name -->
+  <text x="82" y="52" class="v1-full">PROGROWTH PEOPLE SOLUTIONS</text>
+</svg>
